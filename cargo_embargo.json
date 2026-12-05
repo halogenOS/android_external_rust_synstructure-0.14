@@ -1,0 +1,24 @@
+{
+  "features": [
+    "default",
+    "proc-macro"
+  ],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_synstructure_license": "external_rust_crates_synstructure-0.14_license",
+    "libsyn": "libsyn_3",
+    "libsynstructure": "libsynstructure_0_14"
+  },
+  "package": {
+    "synstructure": {
+      "device_supported": false,
+      "host_first_multilib": true
+    }
+  },
+  "workspace_excludes": [
+    "synstructure_test_traits",
+    "test_macros",
+    "test_suite"
+  ]
+}
